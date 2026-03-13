@@ -1,0 +1,7 @@
+{
+  "name": "skycast",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
